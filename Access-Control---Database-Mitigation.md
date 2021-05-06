@@ -1,4 +1,3 @@
-# Access Control: Database Development Mitigation SOP
 Access Control vulnerabilities occur when access to a resource is granted to an attacker. This can include access to the database, restricted packages or executing arbitrary code. Vulnerabilities can be exploited through a database when the execution of a SQL statement containing a user-controlled primary key allows an attacker to view unauthorized records. The system is vulnerable to this breach in security when data enters the system from an untrusted source or data is used to specify the value of a primary key in a SQL query.
 
 ## Defense Against Access Control: Database
